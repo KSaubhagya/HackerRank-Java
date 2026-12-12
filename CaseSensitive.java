@@ -6,8 +6,7 @@ public class Solution {
         a = a.toLowerCase();
         b = b.toLowerCase();
         for (int i=0;i<a.length();i++){
-            b= b.replaceFirst(String.valueOf(a.charAt(i)), "");
-            
+            b= b.replaceFirst(String.valueOf(a.charAt(i)), "");      
         }
         return (b.equals("")) ?  true :  false;
     }
