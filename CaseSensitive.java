@@ -1,7 +1,6 @@
 import java.util.Scanner;
 
 public class Solution {
-
    public static boolean isAnagram(String a, String b) {
         if (a.length() != b.length()) return false;
         a = a.toLowerCase();
