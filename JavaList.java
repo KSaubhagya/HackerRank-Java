@@ -24,7 +24,6 @@ public class Solution {
                 list.remove(index);
             }
         }
-
         
         for (int i = 0; i < list.size(); i++) {
             System.out.print(list.get(i));
@@ -35,5 +34,4 @@ public class Solution {
         }
         sc.close();
     }
-    
 }
